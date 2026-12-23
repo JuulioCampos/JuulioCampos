@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title desc">
+  <title id="title">Julio Campos — Full-stack e desenvolvimento nativo</title>
+  <desc id="desc">Banner escuro com trilhas animadas em verde e azul. C++, TypeScript e C#.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101b20"/>
+      <stop offset=".68" stop-color="#0b141a"/>
+      <stop offset="1" stop-color="#0c2023"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#176951" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#176951" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signal" x1="550" y1="260" x2="1030" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#77ffbd"/>
+      <stop offset="1" stop-color="#65bffa"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#9bbabd" stroke-opacity=".11"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1080" height="320" rx="24"/></clipPath>
+    <clipPath id="illustration"><rect x="586" width="494" height="320"/></clipPath>
+    <path id="track-top" d="M552 102h106l35-36h108l36 36h99l42-42h96"/>
+    <path id="track-mid" d="M565 200h124l36-34h74l27 24h99l48-47h104"/>
+    <path id="track-bottom" d="M573 267h150l47-39h98l38 32h90l29-27h60"/>
+    <style>
+      .trace { fill: none; vector-effect: non-scaling-stroke; }
+      .pulse { stroke-dasharray: 46 740; animation: flow 7s linear infinite; }
+      .pulse-mid { animation-delay: -2.1s; }
+      .pulse-bottom { animation-delay: -4.3s; }
+      .halo { animation: breathe 6s ease-in-out infinite alternate; }
+      @keyframes flow {
+        from { stroke-dashoffset: 52; }
+        to { stroke-dashoffset: -734; }
+      }
+      @keyframes breathe {
+        from { opacity: .56; }
+        to { opacity: .94; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse, .halo { animation: none; }
+        .pulse { stroke-dashoffset: -194; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="320" fill="url(#background)"/>
+    <g clip-path="url(#illustration)">
+      <ellipse class="halo" cx="859" cy="160" rx="270" ry="206" fill="url(#glow)"/>
+      <rect x="588" width="492" height="320" fill="url(#grid)"/>
+      <g class="trace" stroke="#44736f" stroke-opacity=".65" stroke-width="1.5">
+        <use href="#track-top"/>
+        <use href="#track-mid"/>
+        <use href="#track-bottom"/>
+      </g>
+      <g class="trace" stroke="url(#signal)" stroke-linecap="round" stroke-width="2.5">
+        <use class="pulse" href="#track-top"/>
+        <use class="pulse pulse-mid" href="#track-mid"/>
+        <use class="pulse pulse-bottom" href="#track-bottom"/>
+      </g>
+      <g fill="#88f7c6">
+        <circle cx="693" cy="66" r="3"/>
+        <circle cx="973" cy="143" r="3"/>
+        <circle cx="996" cy="260" r="3"/>
+      </g>
+      <rect x="762" y="91" width="154" height="138" rx="23" fill="#0c1d22" stroke="#507e78" stroke-width="1.5"/>
+      <rect x="774" y="103" width="130" height="114" rx="16" fill="#10292a" stroke="#234743"/>
+      <path d="m819 144-17 16 17 16m39-32 17 16-17 16m-25 7 12-46"
+        fill="none" stroke="url(#signal)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <path d="M58 71h27" stroke="#77ffbd" stroke-width="3" stroke-linecap="round"/>
+    <text x="99" y="76" font-family="Consolas, monospace" font-size="17" fill="#9ff5cf">@JuulioCampos</text>
+    <text x="55" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-2" fill="#f0faf8">Julio Campos</text>
+    <text x="59" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#c4dcda">Full-stack e desenvolvimento nativo</text>
+    <text x="59" y="260" font-family="Consolas, monospace" font-size="20" fill="#97c2bf">C++  /  TypeScript  /  C#</text>
+  </g>
+  <rect x=".75" y=".75" width="1078.5" height="318.5" rx="23.25" fill="none" stroke="#3b5f62" stroke-width="1.5"/>
+</svg>
