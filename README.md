@@ -20,6 +20,6 @@ React · TypeScript · PHP · Laravel
 
 ## Atividade no GitHub
 
-**5.893 contribuições** nos 12 meses anteriores a 22 de dezembro de 2026, segundo o gráfico público do GitHub.
+**5.893 contribuições** nos últimos 12 meses, conforme o gráfico público do GitHub consultado em 22/12/2026.
 
 [Ver o gráfico atualizado →](https://github.com/JuulioCampos?tab=overview)
